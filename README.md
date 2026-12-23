@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" alt="Smart Assistive Walking Stick" width="100%">
+  <img src="https://societyfortheblind.org/wp-content/uploads/2014/05/When-you-meet-sans-caption.jpg?w-1600" alt="Smart Assistive Walking Stick" width="100%">
 </p>
 
 <h1 align="center">
